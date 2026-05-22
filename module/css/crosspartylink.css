@@ -1,0 +1,43 @@
+/**
+ * Cross Party Link — panel styles
+ */
+
+/* Search form row */
+.crosspartylink-form {
+	padding: 8px 0 4px 0;
+}
+
+.crosspartylink-form select,
+.crosspartylink-form input[type="text"] {
+	vertical-align: middle;
+}
+
+/* Results table */
+.crosspartylink-results {
+	margin-top: 10px;
+}
+
+.cpl-results-table {
+	border-collapse: collapse;
+	min-width: 400px;
+}
+
+.cpl-results-table th,
+.cpl-results-table td {
+	padding: 4px 10px;
+	text-align: left;
+	border-bottom: 1px solid #e0e0e0;
+}
+
+.cpl-results-table thead th {
+	font-weight: bold;
+	background-color: #f5f5f5;
+}
+
+.cpl-results-table tbody tr:hover {
+	background-color: #fafafa;
+}
+
+.cpl-results-table td:last-child {
+	white-space: nowrap;
+}

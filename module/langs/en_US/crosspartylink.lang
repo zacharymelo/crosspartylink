@@ -1,0 +1,41 @@
+# Copyright (C) 2024  Cross Party Link Module
+#
+# This program is free software: you can redistribute it and/or modify
+# it under the terms of the GNU General Public License as published by
+# the Free Software Foundation, either version 3 of the License, or
+# (at your option) any later version.
+
+#
+# Generic
+#
+ModuleCrosspartylinkName = Cross Party Link
+ModuleCrosspartylinkDesc = Link documents across different third parties (e.g. a supplier invoice from a freight broker to a purchase order from the goods supplier)
+
+#
+# Admin page
+#
+CrosspartylinkSetup = Cross Party Link Setup
+CrosspartylinkAbout = This module adds a "Cross-Party Links" panel to supplier invoice, purchase order, customer order, and customer invoice cards. Use it to link documents that belong to different third parties — for example, linking a customs broker's invoice (Party 2) to a purchase order from your goods supplier (Party 1).
+
+#
+# Panel
+#
+CrossPartyLinks = Cross-Party Links
+SearchByRef = Search by reference
+Search = Search
+SupplierInvoice = Supplier Invoice
+PurchaseOrder = Purchase Order
+CustomerOrder = Customer Order
+CustomerInvoice = Customer Invoice
+Shipment = Shipment
+
+#
+# Messages
+#
+CrossPartyLinkAdded = Cross-party link created successfully
+CrossPartyLinkAlreadyExists = This link already exists
+CrossPartyLinkInvalidType = Invalid object type
+CrossPartyLinkInvalidId = Invalid object ID
+CrossPartyLinkTargetNotFound = Target object not found
+CrossPartyLinkError = Error creating cross-party link
+CrossPartyLinkSelf = Cannot link an object to itself
